@@ -1,16 +1,22 @@
-## Hi there 👋
+# Mahir Shadid
 
-<!--
-**mahirshadid2point0/mahirshadid2point0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher | Educator | Developer
 
-Here are some ideas to get you started:
+I am a researcher, educator, and technology enthusiast dedicated to applying computing and artificial intelligence to real-world challenges. My journey spans academic research, software development, quality assurance, teaching, competitive problem solving, and community leadership.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work focuses on Machine Learning, Deep Learning, Multimodal AI, and Educational Technology, with research contributions in intelligent healthcare systems and AI-assisted learning. As an IEEE-published researcher, lecturer, and former research assistant, I am passionate about bridging the gap between research and practical innovation.
+
+Beyond academia, I enjoy mentoring students, designing intelligent systems, exploring astronomy, and contributing to initiatives that create meaningful social impact.
+
+### Areas of Interest
+
+* Artificial Intelligence & Machine Learning
+* Multimodal Learning
+* Educational Technology
+* Software Engineering
+* Human-Centered Computing
+* AI for Healthcare
+
+### Philosophy
+
+Building technology that educates, empowers, and creates lasting impact.
