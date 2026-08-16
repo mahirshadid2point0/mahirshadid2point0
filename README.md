@@ -9,7 +9,7 @@
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │                                                                              │
-│                         COMPUTE · RESEARCH · TEACH                            │
+│                         COMPUTE · RESEARCH · TEACH                           │
 │                                                                              │
 │       Research is an investigation.                                          │
 │       Software is an instrument.                                             │
@@ -71,7 +71,7 @@ I am particularly interested in problems where intelligent systems must combine 
                                 ▼
                        ┌─────────────────┐
                        │ Analysis &      │
-                       │ Reproducibility│
+                       │ Reproducibility │
                        └─────────────────┘
 ```
 
@@ -358,7 +358,7 @@ This GitHub profile contains a mixture of:
 │  ENGINEERING                        │
 │  ├── Web applications               │
 │  ├── APIs                           │
-│  └── System design                 │
+│  └── System design                  │
 │                                     │
 │  EDUCATION                          │
 │  ├── Teaching materials             │
